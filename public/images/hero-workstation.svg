@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" fill="none">
+<defs>
+  <linearGradient id="screen" x1="220" y1="100" x2="680" y2="500" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#172E58"/><stop offset="1" stop-color="#090F21"/>
+  </linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#56C8FF"/><stop offset="1" stop-color="#655BFF"/>
+  </linearGradient>
+  <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#B28AFF"/><stop offset="1" stop-color="#5969FF"/>
+  </linearGradient>
+  <linearGradient id="base" x1="180" y1="500" x2="720" y2="650">
+    <stop stop-color="#263D69"/><stop offset="1" stop-color="#10182D"/>
+  </linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="15"/></filter>
+  <filter id="shadow"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+
+<ellipse cx="450" cy="590" rx="310" ry="55" fill="#367DFF" opacity=".22" filter="url(#shadow)"/>
+<ellipse cx="450" cy="580" rx="260" ry="28" fill="#6B68FF" opacity=".24" filter="url(#glow)"/>
+
+<!-- Floating orbital rings -->
+<ellipse cx="450" cy="340" rx="370" ry="190" stroke="#548DFF" stroke-opacity=".23" stroke-width="1.5" transform="rotate(-17 450 340)"/>
+<ellipse cx="450" cy="340" rx="330" ry="225" stroke="#A17AFF" stroke-opacity=".18" stroke-width="1.5" transform="rotate(24 450 340)"/>
+
+<!-- Monitor -->
+<path d="M222 145Q222 128 239 128H662Q679 128 679 145V426H222V145Z" fill="#1D2B49" stroke="#759DFF" stroke-opacity=".8" stroke-width="2"/>
+<path d="M236 148H665V407H236V148Z" fill="url(#screen)"/>
+<path d="M236 148H665V407H236V148Z" stroke="#7DBBFF" stroke-opacity=".18"/>
+
+<!-- Editor title bar -->
+<path d="M236 148H665V183H236V148Z" fill="#1A2947"/>
+<circle cx="254" cy="165" r="5" fill="#FF7B91"/>
+<circle cx="272" cy="165" r="5" fill="#FFD06F"/>
+<circle cx="290" cy="165" r="5" fill="#63D9B4"/>
+<text x="450" y="169" fill="#91A9D4" font-size="11" text-anchor="middle" font-family="monospace">eldana.dev — workspace</text>
+
+<!-- Code editor -->
+<g font-family="monospace" font-size="13">
+  <g fill="#61799F">
+    <text x="257" y="216">01</text><text x="257" y="246">02</text>
+    <text x="257" y="276">03</text><text x="257" y="306">04</text>
+    <text x="257" y="336">05</text><text x="257" y="366">06</text>
+  </g>
+  <text x="290" y="216" fill="#B69AFF">const <tspan fill="#75D9F0">developer</tspan> = {</text>
+  <text x="310" y="246" fill="#9BD9A7">name: "Eldana Babu",</text>
+  <text x="310" y="276" fill="#9BD9A7">focus: "Building ideas",</text>
+  <text x="310" y="306" fill="#9BD9A7">stack: ["React", "Node"],</text>
+  <text x="290" y="336" fill="#B69AFF">return <tspan fill="#75D9F0">possibilities</tspan>;</text>
+  <text x="290" y="366" fill="#D9E5FF">};</text>
+</g>
+
+<!-- Monitor stand -->
+<path d="M414 426H486L503 500H397L414 426Z" fill="#263957" stroke="#678ED8" stroke-opacity=".6"/>
+<path d="M370 500H530L562 520H338L370 500Z" fill="#344B76" stroke="#7A9EE5" stroke-opacity=".7"/>
+
+<!-- Floating side panels -->
+<g transform="rotate(-8 160 300)">
+  <rect x="65" y="245" width="155" height="110" rx="12" fill="#142541" stroke="#6C9FFF" stroke-opacity=".8"/>
+  <circle cx="92" cy="277" r="13" fill="#243E70"/>
+  <text x="92" y="282" fill="#77DFFF" font-size="16" text-anchor="middle">⚛</text>
+  <text x="115" y="280" fill="#E5EDFF" font-size="13" font-family="Arial" font-weight="bold">REACT</text>
+  <text x="86" y="319" fill="#91A9CE" font-size="10" font-family="monospace">FRONTEND</text>
+  <path d="M86 334H195" stroke="#526C9D" stroke-opacity=".7"/>
+</g>
+
+<g transform="rotate(8 745 310)">
+  <rect x="680" y="260" width="150" height="105" rx="12" fill="#182342" stroke="#9C83FF" stroke-opacity=".8"/>
+  <circle cx="711" cy="292" r="14" fill="#453A83"/>
+  <text x="711" y="298" fill="#D4C4FF" font-size="15" text-anchor="middle">{ }</text>
+  <text x="737" y="296" fill="#E5EDFF" font-size="13" font-family="Arial" font-weight="bold">API</text>
+  <text x="700" y="337" fill="#A4A9D0" font-size="10" font-family="monospace">CONNECTED</text>
+</g>
+
+<!-- Desk platform -->
+<path d="M160 535L450 478L750 535L450 620L160 535Z" fill="url(#base)" stroke="#6F9EFF" stroke-opacity=".7" stroke-width="2"/>
+<path d="M160 535L450 570L750 535" stroke="#78CFFF" stroke-opacity=".5"/>
+<path d="M450 570V620" stroke="#6C88D7" stroke-opacity=".3"/>
+<path d="M220 535L450 595L690 535" stroke="#8B83FF" stroke-opacity=".25"/>
+
+<!-- Keyboard -->
+<path d="M330 535L450 505L572 535L450 568L330 535Z" fill="#111B31" stroke="#83A8FF" stroke-opacity=".7"/>
+<path d="M350 535L450 510L552 535" stroke="#6FAEFF" stroke-opacity=".5" stroke-width="2"/>
+<g stroke="#617BAF" stroke-opacity=".8" stroke-width="2">
+  <path d="M369 535L450 516M388 541L450 526M409 546L450 535M430 552L450 545"/>
+  <path d="M450 516L531 535M450 526L512 541M450 535L492 546"/>
+</g>
+
+<!-- Floating tech orbs -->
+<circle cx="170" cy="440" r="24" fill="#192C55" stroke="#68CFFF" stroke-opacity=".8"/>
+<text x="170" y="446" fill="#81DBFF" font-size="15" text-anchor="middle" font-family="Arial">JS</text>
+<circle cx="735" cy="450" r="25" fill="#27204D" stroke="#B29BFF" stroke-opacity=".8"/>
+<text x="735" y="456" fill="#C7B6FF" font-size="14" text-anchor="middle" font-family="Arial">TS</text>
+
+<!-- Decorative light points -->
+<g fill="#8CDFFF">
+  <circle cx="120" cy="170" r="3"/><circle cx="760" cy="170" r="3"/>
+  <circle cx="800" cy="410" r="2"/><circle cx="100" cy="390" r="2"/>
+</g>
+<g stroke="#74B9FF" stroke-opacity=".7">
+  <path d="M120 150V190M100 170H140"/>
+  <path d="M780 140V180M760 160H800"/>
+</g>
+</svg>

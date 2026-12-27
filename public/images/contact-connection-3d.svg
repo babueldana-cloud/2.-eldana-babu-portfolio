@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" fill="none">
+<defs>
+ <linearGradient id="mail" x1="210" y1="115" x2="540" y2="350" gradientUnits="userSpaceOnUse"><stop stop-color="#74F3FF"/><stop offset=".48" stop-color="#438CFF"/><stop offset="1" stop-color="#9B62FF"/></linearGradient>
+ <linearGradient id="side" x1="280" y1="260" x2="520" y2="390" gradientUnits="userSpaceOnUse"><stop stop-color="#1B65C8"/><stop offset="1" stop-color="#47258E"/></linearGradient>
+ <linearGradient id="flap" x1="240" y1="145" x2="520" y2="310" gradientUnits="userSpaceOnUse"><stop stop-color="#D8FFFF"/><stop offset=".5" stop-color="#72CFFF"/><stop offset="1" stop-color="#A98CFF"/></linearGradient>
+ <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="matrix(0 210 -280 0 380 250)" gradientUnits="userSpaceOnUse"><stop stop-color="#287BFF" stop-opacity=".34"/><stop offset="1" stop-color="#287BFF" stop-opacity="0"/></radialGradient>
+ <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="13" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="shadow" x="80" y="40" width="600" height="440" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<ellipse cx="380" cy="260" rx="300" ry="205" fill="url(#halo)"/>
+<ellipse cx="380" cy="406" rx="235" ry="34" fill="#287BFF" opacity=".22" filter="url(#shadow)"/>
+<ellipse cx="380" cy="394" rx="238" ry="38" stroke="#4ABFFF" stroke-opacity=".6" stroke-width="2"/>
+<ellipse cx="380" cy="394" rx="190" ry="24" stroke="#A17BFF" stroke-opacity=".75" stroke-width="2"/>
+<!-- floating message cards -->
+<g filter="url(#glow)"><rect x="82" y="112" width="126" height="88" rx="17" fill="#101F46" stroke="#62DFFF" stroke-opacity=".8"/><path d="M106 141h78M106 158h58M106 175h43" stroke="#83DFFF" stroke-width="5" stroke-linecap="round" opacity=".85"/></g>
+<g transform="rotate(9 620 154)" filter="url(#glow)"><rect x="555" y="103" width="126" height="94" rx="18" fill="#171A4B" stroke="#A58AFF" stroke-opacity=".85"/><path d="M580 132h74M580 151h57M580 170h37" stroke="#BDAAFF" stroke-width="5" stroke-linecap="round" opacity=".9"/></g>
+<!-- orbit lines -->
+<path d="M93 294C156 62 565 40 674 250" stroke="#4BBEFF" stroke-opacity=".42" stroke-width="2" stroke-dasharray="8 12"/>
+<path d="M104 331C239 474 559 461 663 299" stroke="#A17BFF" stroke-opacity=".45" stroke-width="2" stroke-dasharray="7 11"/>
+<!-- envelope 3D body -->
+<path d="M205 211 367 115c9-5 20-5 29 0l160 96c9 5 14 15 14 25v133c0 14-11 25-25 25H216c-14 0-25-11-25-25V236c0-10 5-20 14-25Z" fill="#0D1B3D" stroke="#66DFFF" stroke-width="3"/>
+<path d="m191 238 178 119c8 5 18 5 26 0l175-119v131c0 14-11 25-25 25H216c-14 0-25-11-25-25V238Z" fill="url(#side)" stroke="#5DCBFF" stroke-width="2"/>
+<path d="m207 219 157 110c14 10 33 10 47 0l158-110-155-94c-10-6-22-6-32 0L207 219Z" fill="url(#flap)" stroke="#D3F9FF" stroke-width="3"/>
+<path d="m207 219 157 110c14 10 33 10 47 0l158-110" stroke="#4F9DFF" stroke-width="3"/>
+<path d="m191 369 144-103M563 369 417 266" stroke="#7EDFFF" stroke-opacity=".65" stroke-width="3"/>
+<!-- message badge -->
+<g filter="url(#glow)"><circle cx="380" cy="235" r="47" fill="#0C1B42" stroke="#8AEAFF" stroke-width="3"/><path d="M354 224c0-7 6-13 13-13h26c7 0 13 6 13 13v17c0 7-6 13-13 13h-11l-14 10v-10h-1c-7 0-13-6-13-13v-17Z" fill="url(#mail)"/><path d="m361 220 19 15 19-15" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<!-- small floating tech nodes -->
+<g><circle cx="137" cy="274" r="9" fill="#68E7FF"/><circle cx="628" cy="285" r="8" fill="#B18AFF"/><circle cx="282" cy="82" r="6" fill="#65DFFF"/><circle cx="492" cy="75" r="7" fill="#B18AFF"/><path d="M137 274 164 253M628 285l-23-22M282 82l17 22M492 75l-17 22" stroke="#74DFFF" stroke-opacity=".65" stroke-width="2"/></g>
+</svg>
