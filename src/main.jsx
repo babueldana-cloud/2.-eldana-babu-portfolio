@@ -47,7 +47,7 @@ const projects = [
     category: "RESPONSIVE PRODUCT SHOWCASE",
     description: "A responsive product-presentation website inspired by Apple's clean visual storytelling.",
     stack: ["HTML", "CSS", "JavaScript"],
-    live: "https://babueldana-cloud.github.io/responsive-apple-clone/",
+    live: "https://responsive-apple-clone.onrender.com",
     github: "https://github.com/babueldana-cloud/responsive-apple-clone",
     visual: "apple", image: "/images/apple-clone.webp", imageFit: "contain", label: "AIRPODS PRO", sub: "A sound experience"
   }

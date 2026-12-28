@@ -38,7 +38,7 @@ The production-ready files are generated in `dist/`.
 - ChatGPT Clone: https://chatgpt-clone-frontend-production.up.railway.app
 - Evangadi Community Q&A Forum: https://evangadi-forum-web.onrender.com
 - Netflix Clone: https://netflix-clone-production-0fabb259.up.railway.app/index.html
-- Apple Clone: https://babueldana-cloud.github.io/responsive-apple-clone/
+- Apple Clone: https://responsive-apple-clone.onrender.com
 
 ## Notes
 
